@@ -1,0 +1,161 @@
+<<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#21172e">
+<title>To Someone Special</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; display: grid; place-items: center;
+    padding: 24px 16px; color: #fff7fb;
+    font-family: Georgia, "Times New Roman", serif;
+    background:
+      radial-gradient(circle at 18% 18%, #765080 0, transparent 35%),
+      radial-gradient(circle at 85% 82%, #75465f 0, transparent 34%),
+      linear-gradient(145deg, #171526, #302039 55%, #201827);
+  }
+  .glow { position: fixed; width: 240px; height: 240px; border-radius: 50%;
+    background: #f2a9cb; filter: blur(100px); opacity: .12; pointer-events: none; }
+  .glow.one { top: -90px; left: -80px; }
+  .glow.two { bottom: -100px; right: -80px; background: #b9a5ff; }
+  .card {
+    position: relative; z-index: 1; width: min(100%, 440px); padding: 38px 27px 30px;
+    text-align: center; border: 1px solid #ffffff28; border-radius: 26px;
+    background: linear-gradient(145deg, #ffffff18, #ffffff09);
+    box-shadow: 0 24px 80px #08051080, inset 0 1px #ffffff20;
+    backdrop-filter: blur(15px); -webkit-backdrop-filter: blur(15px);
+  }
+  .tiny { color: #e8bdd4; font: 11px Arial, sans-serif; letter-spacing: .24em; text-transform: uppercase; }
+  .ornament { margin: 18px 0 10px; color: #f3c4d9; font-size: 20px; }
+  h1 { margin: 0; font-size: clamp(34px, 9vw, 43px); line-height: 1.16; font-weight: 400; }
+  .subtitle { margin: 15px 0 25px; color: #e8d9e4; font: 14px/1.8 Arial, sans-serif; }
+  button {
+    border: 1px solid #f1c5dc99; border-radius: 999px; padding: 13px 24px;
+    color: #fff8fc; background: #e9a9ca24; font: 13px Arial, sans-serif;
+    letter-spacing: .04em; cursor: pointer; transition: .2s ease;
+  }
+  button:hover { background: #f0b7d43b; transform: translateY(-2px); }
+  #message { display: none; margin-top: 27px; padding: 22px 18px; text-align: left;
+    color: #f8edf3; font-size: 16px; line-height: 1.9;
+    border: 1px solid #ffffff20; border-radius: 17px; background: #ffffff0b; }
+  #message.show { display: block; animation: reveal .8s ease both; }
+  .placeholder { color: #e9c6d9; font-style: italic; }
+  .footer { margin-top: 27px; color: #c6aec2; font: 11px Arial, sans-serif; letter-spacing: .12em; }
+  .sparkle { position: fixed; pointer-events: none; color: #e9c6df; opacity: .65; animation: drift 7s ease-in-out infinite alternate; }
+  .s1 { top: 13%; left: 12%; } .s2 { top: 24%; right: 12%; animation-delay: -2s; }
+  .s3 { bottom: 17%; left: 17%; animation-delay: -4s; } .s4 { bottom: 12%; right: 16%; animation-delay: -1s; }
+  @keyframes reveal { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes drift { from { transform: translateY(0); } to { transform: translateY(-13px); } }
+  @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+</style>
+</head>
+<body>
+<div class="glow one"></div><div class="glow two"></div>
+<div class="sparkle s1">✧</div><div class="sparkle s2">✦</div>
+<div class="sparkle s3">✧</div><div class="sparkle s4">✦</div>
+<main class="card">
+  <div class="tiny">A LITTLE SOMETHING FOR YOU</div>
+  <div class="ornament">✧ &nbsp; ✦ &nbsp; ✧</div>
+  <h1>To someone special</h1>
+  <p class="subtitle">Some things are better left unspoken,<br>but never unfelt.</p>
+  <button id="openButton" type="button" aria-expanded="false">Open this little note</button>
+  <section id="message" aria-live="polite">
+    <p class="placeholder">[ Write your own words here. ]</p>
+    <p class="placeholder">[ Tell her how much you care, in your own way. ]</p>
+  </section>
+  <div class="footer">NO OCCASION. NO EXPECTATIONS. JUST THOUGHTFULNESS.</div>
+</main>
+<script>
+  const button = document.getElementById('openButton');
+  const message = document.getElementById('message');
+  button.addEventListener('click', () => {
+    const isOpen = message.classList.toggle('show');
+    button.textContent = isOpen ? 'Close the note' : 'Open this little note';
+    button.setAttribute('aria-expanded', String(isOpen));
+  });
+</script>
+</body>
+</html>!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#21172e">
+<title>To Someone Special</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; display: grid; place-items: center;
+    padding: 24px 16px; color: #fff7fb;
+    font-family: Georgia, "Times New Roman", serif;
+    background:
+      radial-gradient(circle at 18% 18%, #765080 0, transparent 35%),
+      radial-gradient(circle at 85% 82%, #75465f 0, transparent 34%),
+      linear-gradient(145deg, #171526, #302039 55%, #201827);
+  }
+  .glow { position: fixed; width: 240px; height: 240px; border-radius: 50%;
+    background: #f2a9cb; filter: blur(100px); opacity: .12; pointer-events: none; }
+  .glow.one { top: -90px; left: -80px; }
+  .glow.two { bottom: -100px; right: -80px; background: #b9a5ff; }
+  .card {
+    position: relative; z-index: 1; width: min(100%, 440px); padding: 38px 27px 30px;
+    text-align: center; border: 1px solid #ffffff28; border-radius: 26px;
+    background: linear-gradient(145deg, #ffffff18, #ffffff09);
+    box-shadow: 0 24px 80px #08051080, inset 0 1px #ffffff20;
+    backdrop-filter: blur(15px); -webkit-backdrop-filter: blur(15px);
+  }
+  .tiny { color: #e8bdd4; font: 11px Arial, sans-serif; letter-spacing: .24em; text-transform: uppercase; }
+  .ornament { margin: 18px 0 10px; color: #f3c4d9; font-size: 20px; }
+  h1 { margin: 0; font-size: clamp(34px, 9vw, 43px); line-height: 1.16; font-weight: 400; }
+  .subtitle { margin: 15px 0 25px; color: #e8d9e4; font: 14px/1.8 Arial, sans-serif; }
+  button {
+    border: 1px solid #f1c5dc99; border-radius: 999px; padding: 13px 24px;
+    color: #fff8fc; background: #e9a9ca24; font: 13px Arial, sans-serif;
+    letter-spacing: .04em; cursor: pointer; transition: .2s ease;
+  }
+  button:hover { background: #f0b7d43b; transform: translateY(-2px); }
+  #message { display: none; margin-top: 27px; padding: 22px 18px; text-align: left;
+    color: #f8edf3; font-size: 16px; line-height: 1.9;
+    border: 1px solid #ffffff20; border-radius: 17px; background: #ffffff0b; }
+  #message.show { display: block; animation: reveal .8s ease both; }
+  .placeholder { color: #e9c6d9; font-style: italic; }
+  .footer { margin-top: 27px; color: #c6aec2; font: 11px Arial, sans-serif; letter-spacing: .12em; }
+  .sparkle { position: fixed; pointer-events: none; color: #e9c6df; opacity: .65; animation: drift 7s ease-in-out infinite alternate; }
+  .s1 { top: 13%; left: 12%; } .s2 { top: 24%; right: 12%; animation-delay: -2s; }
+  .s3 { bottom: 17%; left: 17%; animation-delay: -4s; } .s4 { bottom: 12%; right: 16%; animation-delay: -1s; }
+  @keyframes reveal { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes drift { from { transform: translateY(0); } to { transform: translateY(-13px); } }
+  @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+</style>
+</head>
+<body>
+<div class="glow one"></div><div class="glow two"></div>
+<div class="sparkle s1">✧</div><div class="sparkle s2">✦</div>
+<div class="sparkle s3">✧</div><div class="sparkle s4">✦</div>
+<main class="card">
+  <div class="tiny">A LITTLE SOMETHING FOR YOU</div>
+  <div class="ornament">✧ &nbsp; ✦ &nbsp; ✧</div>
+  <h1>To someone special</h1>
+  <p class="subtitle">Some things are better left unspoken,<br>but never unfelt.</p>
+  <button id="openButton" type="button" aria-expanded="false">Open this little note</button>
+  <section id="message" aria-live="polite">
+    <p class="placeholder">[ Goodmorning dear, I cannot write in indonesian here because its a type of different area but whatever. Goodmorningto you again my beautiful princess.
+      I honestly dont know what to say but i deeply care about you and i hope u do see this at morning or else i am going to be embrassed.]</p>
+    <p class="placeholder">[ I very much deeply care about you and your health, i am also concerned about your daily whereabouts, i want to know alot of things about you. I already know some but its not enough to fully understand you.
+      i want to let you know that i deeply care and havr affection towards you.Byeeee]</p>
+  </section>
+  <div class="footer">NO OCCASION. NO EXPECTATIONS. JUST THOUGHTFULNESS.</div>
+</main>
+<script>
+  const button = document.getElementById('openButton');
+  const message = document.getElementById('message');
+  button.addEventListener('click', () => {
+    const isOpen = message.classList.toggle('show');
+    button.textContent = isOpen ? 'Close the note' : 'Open this little note';
+    button.setAttribute('aria-expanded', String(isOpen));
+  });
+</script>
+</body>
+</html>
